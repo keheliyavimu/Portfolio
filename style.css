@@ -1,0 +1,210 @@
+/* ===== Global Layout ===== */
+body {
+    background: radial-gradient(circle at top left, #0a0a10 0%, #090b12 40%, #0d1117 100%);
+    color: #e7eef6;
+    font-family: "Inter", "Segoe UI", Roboto, sans-serif;
+    line-height: 1.65;
+    font-size: 1rem;
+    transition: all 0.3s ease-in-out;
+}
+
+/* ===== Streamlit Layout (more full width but centered) ===== */
+.block-container {
+    padding-top: 1.4rem !important;
+    padding-bottom: 1rem !important;
+    max-width: 1150px !important;   /* was 880px — fuller view */
+    margin: auto !important;
+}
+
+
+/* ===== Section Titles ===== */
+.section-title {
+    font-size: 2rem;
+    font-weight: 700;
+    background: linear-gradient(90deg, #00bfff, #00e6b8);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    letter-spacing: 0.5px;
+    margin-top: 2.2rem;
+    margin-bottom: 0.8rem;
+    position: relative;
+    text-align: left;
+    animation: fadeInUp 0.6s ease forwards;
+}
+.section-title::after {
+    content: "";
+    display: block;
+    width: 55px;
+    height: 3px;
+    background: linear-gradient(90deg, #00bfff, #00e6b8);
+    margin-top: 0.4rem;
+    border-radius: 2px;
+}
+
+/* ===== Project Cards (wider and richer look) ===== */
+.project-card {
+    background: rgba(18, 19, 22, 0.88);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(0, 191, 255, 0.18);
+    border-radius: 18px;
+    padding: 2rem 2.3rem;  /* more spacious horizontally */
+    margin-bottom: 1.8rem;
+    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.4);
+    transition: all 0.4s ease;
+    animation: fadeInUp 0.6s ease forwards;
+}
+.project-card:hover {
+    transform: translateY(-5px) scale(1.008);
+    border-color: rgba(0, 191, 255, 0.4);
+    box-shadow: 0 14px 36px rgba(0, 191, 255, 0.18);
+}
+
+/* ===== Project Header ===== */
+.project-header {
+    font-size: 1.6rem;  /* slightly larger */
+    font-weight: 700;
+    color: #00d2ff;
+    margin-bottom: 1rem;
+    text-shadow: 0 0 10px rgba(0, 210, 255, 0.5);
+}
+
+
+/* ===== Subsections ===== */
+.subsection {
+    margin-top: 0.8rem;
+    margin-bottom: 0.5rem;
+    font-weight: 600;
+    color: #aab4c5;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    letter-spacing: 0.5px;
+}
+
+/* ===== Tech Tags ===== */
+.tech {
+    display: inline-block;
+    background: linear-gradient(90deg, rgba(0,191,255,0.12), rgba(0,230,184,0.12));
+    color: #00d2ff;
+    padding: 5px 11px;
+    border-radius: 14px;
+    margin: 2px 5px 2px 0;
+    font-size: 0.85rem;
+    font-weight: 500;
+    border: 1px solid rgba(0,191,255,0.25);
+    transition: background 0.3s ease, transform 0.2s ease;
+}
+.tech:hover {
+    background: linear-gradient(90deg, rgba(0,191,255,0.25), rgba(0,230,184,0.25));
+    transform: translateY(-2px);
+}
+
+/* ===== Highlight Text ===== */
+.highlight {
+    color: #00e6b8;
+    font-weight: 600;
+}
+
+/* ===== Effort Box ===== */
+.effort-box {
+    background: rgba(20, 22, 28, 0.75);
+    color: #e7eef6;
+    padding: 12px 14px;
+    border-radius: 8px;
+    margin-top: 6px;
+    font-size: 0.92rem;
+    border-left: 4px solid #00bfff;
+    display: flex;
+    align-items: center;
+    box-shadow: 0 2px 6px rgba(0, 191, 255, 0.08);
+}
+.effort-box::before {
+    content: "⚙️";
+    margin-right: 10px;
+}
+
+/* ===== Dividers ===== */
+.divider {
+    height: 1px;
+    background: linear-gradient(90deg, rgba(0,191,255,0.45), rgba(0,230,184,0.15));
+    border: none;
+    margin: 2.6rem 0;  /* tighter spacing */
+}
+
+/* ===== Footer ===== */
+.footer {
+    text-align: center;
+    padding: 1.6rem 0 3rem 0;
+    border-top: 1px solid rgba(255,255,255,0.05);
+}
+.footer a {
+    color: #00d2ff;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+.footer a:hover {
+    color: #00e6b8;
+}
+.footnote {
+    color: #6d7680;
+    font-size: 0.9rem;
+    margin-top: 0.6rem;
+}
+
+/* ===== Certificates & Links ===== */
+a {
+    color: #00ffff !important; /* bright cyan */
+    font-weight: 600;
+    text-decoration: none;
+    transition: all 0.3s ease-in-out;
+    border-bottom: 1px solid rgba(0, 255, 255, 0.4);
+}
+a:hover {
+    color: #00ffa3 !important;
+    border-bottom: 1px solid #00ffa3;
+    text-shadow: 0 0 8px rgba(0, 255, 255, 0.6);
+    transform: scale(1.02);
+}
+
+/* ===== Expander Customization ===== */
+div[data-testid="stExpander"] {
+    background: rgba(18, 19, 22, 0.75) !important;
+    border: 1px solid rgba(0, 191, 255, 0.2) !important;
+    border-radius: 14px !important;
+    box-shadow: 0 5px 18px rgba(0, 191, 255, 0.1) !important;
+    transition: all 0.3s ease-in-out !important;
+    overflow: hidden !important;
+    margin-bottom: 0.8rem !important;
+}
+div[data-testid="stExpander"] > details > summary {
+    background: linear-gradient(90deg, rgba(0,191,255,0.08), rgba(0,230,184,0.1)) !important;
+    color: #e7eef6 !important;
+    font-weight: 600 !important;
+    font-size: 1rem !important;
+    border-radius: 12px !important;
+    padding: 0.8rem 1.1rem !important;
+    cursor: pointer !important;
+    transition: all 0.3s ease !important;
+}
+div[data-testid="stExpander"] > details > summary:hover {
+    background: linear-gradient(90deg, rgba(0,191,255,0.2), rgba(0,230,184,0.25)) !important;
+    box-shadow: 0 0 10px rgba(0,191,255,0.15);
+}
+div[data-testid="stExpander"] > details > div {
+    background: rgba(255,255,255,0.02) !important;
+    color: #e7eef6 !important;
+    padding: 1.2rem 1.5rem !important;
+    border-top: 1px solid rgba(0,191,255,0.12);
+}
+details > summary::-webkit-details-marker {
+    display: none !important;
+}
+
+/* ===== Animation ===== */
+@keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(12px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+.project-card,
+.section-title {
+    animation: fadeInUp 0.6s ease forwards;
+}
